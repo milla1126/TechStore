@@ -1,0 +1,264 @@
+body {
+    font-family: Arial Black, Times, serif;
+    background-color: whitesmoke;
+    margin: 0;
+}   
+.navbar {
+    background-color: rgb(62, 26, 160);
+    color: white;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-centro{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.logo{
+    font-weight: bold;
+    font-size: 30px;
+}
+.carrito, .cuenta {
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+    color: white;
+}
+.producto {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+}
+@media (max-width: 600px) {
+    .busqueda {
+        display: none;
+    }
+}
+.img-ancha{
+    width: 100%;
+    height: auto;
+    margin-top: 5px;
+}
+.busqueda {
+    padding: 8px 14px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    width: 500px;
+}
+/*sello pagina*/
+footer {
+    background-color: #321568;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+/*producto*/
+.products {
+    padding: 50px;
+}
+
+.products h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    background: white;
+}
+
+.product-card img {
+    width: 60%;
+    height: auto;
+}
+
+.product-card h3 {
+    margin: 15px 0 10px;
+}
+
+.product-card span {
+    display: block;
+    margin: 10px 0;
+    font-size: 20px;
+    color: #681f1f;
+    font-weight: bold;
+}
+
+.product-card button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #47139c;
+    color: white;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/*carrito*/
+.cart-panel {
+  position: fixed;
+  top: 70px;
+  right: 0;
+  width: 300px;
+  height: calc(100% - 70px);
+  background: white;
+  border-left: 2px solid #ddd;
+  padding: 15px;
+  z-index: 2000;
+
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+}
+
+.cart-panel.activo {
+  transform: translateX(0);
+}
+
+.cart-panel button {
+  width: 100%;
+  padding: 10px;
+  background: #470c80;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 5px;
+}
+
+.cart-item span {
+  flex: 1;
+}
+
+.cart-item button {
+  padding: 3px 7px;
+  border: none;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.btn-mas {
+  background: green;
+  color: white;
+}
+
+.btn-menos {
+  background: purple;
+  color: white;
+}
+
+.btn-eliminar {
+  background: red;
+  color: white;
+}
+/* cuenta */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3000;
+}
+
+.hidden {
+  display: none;
+}
+.modal-content {
+  background: white;
+  padding: 25px;
+  width: 320px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.modal-content h2 {
+  margin-bottom: 15px;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 3px;
+  margin-bottom: 10px;
+}
+
+.modal-content button {
+  width: 100%;
+  padding: 10px;
+  background: #531313;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.switch {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.switch span {
+  color: #531313;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.close {
+  float: right;
+  cursor: pointer;
+}
+/*barra de busqueda*/
+.search-container {
+  position: relative;
+}
+
+.sugerencias {
+  position: absolute;
+  top: 45px;
+  width: 100%;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 2000;
+}
+
+.sugerencias div {
+  padding: 10px;
+  cursor: pointer;
+  color: black;
+}
+
+.sugerencias div:hover {
+  background-color: #f1f1f1;
+}
+

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="esp">
+<head> 
+  <meta charset="UTF-8">
+  <title>www.TechStore.com</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="nav-centro">
+    <span class="logo">TECH STORE</span>
+
+    <div class="search-container">
+      <input 
+        type="text" 
+        class="busqueda" 
+        placeholder="Busca aqui la tecnologia para ti"
+        oninput="autoCompletar()"
+      >
+      <div id="sugerencias" class="sugerencias"></div>
+    </div>
+
+    <span class="carrito" onclick="abrirCarrito()">🛒<sup id="contador">0</sup></span>
+    <span class="cuenta" onclick="abrirCuenta()">cuenta👤</span>
+  </div>
+</header>
+<div id="cart-panel" class="cart-panel">
+  <h3>Carrito</h3>
+
+  <div id="cart-items"></div>
+
+  <hr>
+  <p><strong>Total:</strong> $<span id="cart-total">0</span></p>
+
+  <button onclick="checkout()">Finalizar compra</button>
+</div>
+<div id="account-modal" class="modal hidden">
+  <div class="modal-content">
+    <span class="close" onclick="toggleAccount()">✖</span>
+
+    <h2 id="account-title">Iniciar Sesión</h2>
+
+    <!-- CAMPOS REGISTRO -->
+    <input type="text" id="nombre" placeholder="Nombre" class="register-field hidden">
+    <input type="text" id="apellido" placeholder="Apellido" class="register-field hidden">
+    <input type="tel" id="telefono" placeholder="Teléfono" class="register-field hidden">
+
+    <!-- CAMPOS COMUNES -->
+    <input type="email" id="email" placeholder="Correo electrónico">
+    <input type="password" id="password" placeholder="Contraseña">
+
+    <button id="account-btn" onclick="login()">Ingresar</button>
+
+    <p class="switch">
+      ¿No tienes cuenta?
+      <span onclick="switchAccountMode()">Regístrate</span>
+    </p>
+  </div>
+</div>
+<img src="img/tecno.jpg" class="img-ancha">
+<section class="products">
+  <h2>Productos destacados</h2>
+
+  <div class="product-grid">
+
+    <div class="product-card">
+      <img src="img/lenovo.jpg" alt="Notebook Gamer">
+      <h3>Notebook Gamer Lenovo</h3>
+      <p>Intel i5 · RTX 3050 · 16GB RAM</p>
+      <span>$899.990</span>
+      <button onclick="addToCart(1)">Comprar</button>
+    </div>
+
+    <div class="product-card">
+      <img src="img/audifonos.jpg" alt="Audífonos">
+      <h3>Audífonos Gamer</h3>
+      <p>Sonido envolvente 7.1</p>
+      <span>$59.990</span>
+      <button onclick="addToCart(2)">Comprar</button>
+    </div>
+
+    <div class="product-card">
+      <img src="img/mouse.jpg" alt="Mouse Gamer">
+      <h3>Mouse RGB Gamer</h3>
+      <p>16000 DPI · RGB</p>
+      <span>$29.990</span>
+       <button onclick="addToCart(3)">Comprar</button>
+    </div>
+  </div>
+</section>
+<script src="script.js"></script>
+
+<footer>
+  <p>© 2026 TechStore - Todos los derechos reservados</p>
+</footer>
+</body> 
+</html>
